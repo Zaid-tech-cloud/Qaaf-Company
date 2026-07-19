@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- SEO Meta Tags -->
+    <title>About Qaaf Company | Top Clothing Factory in Sialkot</title>
+    <meta name="description" content="Learn about Outfitory, your trusted premium clothing manufacturing partner based in the global textile hub of Sialkot, Punjab, Pakistan.">
+    <meta name="keywords" content="Qaaf Company manufacturing, Sialkot textile hub, clothing exporter Pakistan, B2B apparel manufacturer, premium stitching unit, Sialkot factory information">
+    <meta name="author" content="Qaaf Company Manufacturing">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* Base Styling & Overflow Fix */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+        html { -webkit-text-size-adjust: 100%; }
+        body { background-color: #f8f9fa; overflow-x: hidden; width: 100%; }
+        img { max-width: 100%; display: block; }
+        
+        /* Consistent Header Styling */
+        .top-bar { background-color: #000; color: #fff; font-size: 12px; text-align: center; padding: 8px 10px; letter-spacing: 1px; }
+        header { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 20px 5%; 
+            background-color: #fff; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05); 
+            position: sticky; 
+            top: 0; 
+            z-index: 100;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .logo { font-size: 28px; font-weight: 700; color: #111; text-decoration: none; letter-spacing: 2px; }
+        .nav-links { display: flex; gap: 30px; flex-wrap: wrap; justify-content: center; align-items: center; }
+        .nav-links a { text-decoration: none; color: #333; font-weight: 600; font-size: 14px; text-transform: uppercase; transition: color 0.3s ease; }
+        .nav-links a:hover, .nav-links a.active { color: #888; border-bottom: 2px solid #000; padding-bottom: 2px; }
+        .header-icons { display: flex; gap: 20px; font-size: 18px; color: #333; cursor: pointer; }
+
+        /* ===== Tablet ===== */
+        @media (max-width: 991px) {
+            header { padding: 18px 4%; }
+            .nav-links { gap: 18px; }
+            .nav-links a { font-size: 13px; }
+        }
+
+        /* Banner Style */
+        .page-banner { height: 300px; background: #111; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff; text-align: center; padding: 0 20px; }
+        .page-banner h1 { font-size: 40px; text-transform: uppercase; letter-spacing: 2px; text-align: center; }
+
+        @media (max-width: 991px) {
+            .page-banner { height: 250px; }
+            .page-banner h1 { font-size: 32px; }
+        }
+
+        @media (max-width: 360px) {
+            .page-banner h1 { font-size: 22px; }
+        }
+
+        /* Factory Section Styling (Fully Responsive Grid) */
+        .factory-section { padding: 80px 5%; max-width: 1100px; margin: 0 auto; display: flex; gap: 50px; align-items: center; }
+        .factory-content { flex: 1; }
+        .factory-content h2 { font-size: 32px; font-weight: 800; text-transform: uppercase; margin-bottom: 20px; color: #111; letter-spacing: 1px; }
+        .factory-content p { font-size: 15px; color: #555; line-height: 1.8; margin-bottom: 15px; }
+        .factory-images { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        .factory-images img { width: 100%; height: 280px; object-fit: cover; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+
+        @media (max-width: 991px) {
+            .factory-section { padding: 60px 4%; gap: 35px; }
+            .factory-content h2 { font-size: 26px; }
+            .factory-images img { height: 220px; }
+        }
+
+        /* FAQ Section */
+        .faq-section { padding: 40px 5% 80px; max-width: 800px; margin: 0 auto; }
+        .faq-section h2 { text-align: center; margin-bottom: 40px; text-transform: uppercase; font-size: 28px; font-weight: 800; letter-spacing: 1px; }
+        .faq-category-title { margin-top: 35px; margin-bottom: 20px; color: #111; font-size: 18px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-left: 4px solid #ff4757; padding-left: 12px; }
+        .faq-item { background: #fff; margin-bottom: 15px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); overflow: hidden; }
+        .faq-question { width: 100%; padding: 20px; background: #fff; border: none; text-align: left; font-size: 16px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: 0.3s; color: #222; gap: 15px; }
+        .faq-question:hover { background: #f0f0f0; }
+        .faq-question i { flex-shrink: 0; }
+        .faq-answer { padding: 0 20px; font-size: 15px; color: #555; line-height: 1.8; max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+        .faq-answer p { padding-bottom: 20px; }
+
+        @media (max-width: 991px) {
+            .faq-section { padding: 30px 4% 70px; max-width: 100%; }
+        }
+        
+        footer { background-color: #111; color: #fff; padding: 40px 5%; text-align: center; }
+        .whatsapp-float { position: fixed; width: 60px; height: 60px; bottom: 30px; right: 30px; background-color: #25d366; color: #FFF; border-radius: 50px; text-align: center; font-size: 35px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); z-index: 1000; display: flex; justify-content: center; align-items: center; text-decoration: none; }
+
+        /* ========================================================
+           MOBILE & TABLET RESPONSIVE STYLES (VIP Optimization)
+           ======================================================== */
+        @media (max-width: 768px) {
+            header { flex-direction: column; padding: 15px 4%; gap: 10px; }
+            .logo { font-size: 22px; }
+            .nav-links { gap: 12px 15px; font-size: 12px; width: 100%; }
+            .header-icons { gap: 15px; font-size: 16px; margin-top: 5px; display: none; }
+
+            .page-banner { height: 200px; }
+            .page-banner h1 { font-size: 26px; }
+
+            /* Factory Section Stacked Layout for Mobile */
+            .factory-section { flex-direction: column; padding: 40px 5%; gap: 30px; }
+            .factory-content h2 { font-size: 24px; text-align: center; }
+            .factory-content p { font-size: 14px; text-align: justify; }
+            
+            /* Pictures Mobile par aik dusre ke upar aayengi aur perfect ratio mein rahengi */
+            .factory-images { width: 100%; grid-template-columns: 1fr; gap: 15px; }
+            .factory-images img { height: 240px; }
+
+            /* FAQ Adjustments for Smaller Screens */
+            .faq-section { padding: 30px 5% 60px; }
+            .faq-section h2 { font-size: 22px; margin-bottom: 25px; }
+            .faq-category-title { font-size: 15px; margin-top: 25px; }
+            .faq-question { font-size: 14px; padding: 15px; }
+            .faq-answer { font-size: 13px; }
+            
+            .whatsapp-float { width: 50px; height: 50px; font-size: 28px; bottom: 20px; right: 20px; }
+        }
+
+        @media (max-width: 400px) {
+            .nav-links { gap: 10px 14px; }
+            .nav-links a { font-size: 10.5px; }
+            .factory-images img { height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">WORLDWIDE SHIPPING AVAILABLE | PREMIUM MANUFACTURING</div>
+
+    <header>
+        <a href="index.html" class="logo">Qaaf Company</a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="sports-wear.html">Sports Wear</a>
+            <a href="casual-wear.html">Casual Wear</a>
+            <a href="customization.html">Customization</a>
+            <a href="about.html" class="active">About Us</a>
+        </nav>
+        <div class="header-icons">
+            <i class="fas fa-search"></i>
+            <i class="far fa-user"></i>
+            <i class="fas fa-shopping-cart"></i>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <h1>Factory & FAQs</h1>
+    </section>
+
+    <section class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+
+        <!-- Category 1: Design & Technical Specifications -->
+        <h3 class="faq-category-title">Design & Technical Specifications</h3>
+        
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">I only have a rough sketch or an AI-generated image. Can you work with that? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer">
+                <p>Yes. You do not need a professional tech pack to start. If you provide an AI image, photo reference, or sketch, we will translate it into a digital mockup and a production-ready pattern for you.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">What file formats do you accept for designs and logos? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer">
+                <p>We prefer vector files such as PDF, or EPS. If you only have high-resolution PNG or JPEG images, we will convert them into the required manufacturing formats for clean printing or embroidery.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">Do I need to provide my own sizing charts? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer">
+                <p>You can provide your own measurement charts, or you can use our standard US, UK, or European sizing templates if you do not have your own.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">How do you ensure the final product matches my concept image? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer">
+                <p>Before bulk production starts, we create a physical sample based on your concept. We send you detailed photos or ship the physical sample to you for approval. Bulk manufacturing only begins after you sign off on this sample.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">Can you match exact colors from my digital design? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer">
+                <p>For the closest match, provide standard Pantone color codes. If you don't have them, we will match the fabric and print colors as closely as possible to the digital artwork you submit.</p>
+            </div>
+        </div>
+
+        <!-- Category 2: Production, Ordering & Logistics -->
+        <h3 class="faq-category-title">Production, Ordering & Logistics</h3>
+        
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">What is your Minimum Order Quantity (MOQ)? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer">
+                <p>Our standard minimum is 33 pieces per design or colorway.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">How long does the entire process take? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer">
+                <p>Once the sample is approved, bulk manufacturing takes 2 weeks (Depending on the quantity). Shipping timelines depend on your location and method (air or sea freight).</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">Do you handle inner labels and packaging? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer">
+                <p>Yes. We print or sew your custom neck labels, add hang tags, and pack the items in branded packaging before shipping.</p>
+            </div>
+        </div>
+
+        <!-- Category 3: What-If & Problem Resolution -->
+        <h3 class="faq-category-title">"What-If" & Problem Resolution</h3>
+        
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">What if the bulk production quality does not match the approved sample? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer">
+                <p>We guarantee that bulk production matches your signed-off sample. If any items have manufacturing defects, measurement deviations outside standard tolerances, or incorrect materials, we will remake those pieces or issue a credit.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">What if I want to make changes to the design after production has started? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer">
+                <p>Once bulk cutting and sewing begin, the design cannot be changed. If you need alterations after seeing the initial sample, we must implement those changes before you give the final approval for bulk production.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">What if the fabric I want for my AI concept design is not available? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer">
+                <p>If an exact fabric match cannot be sourced, we will send you photos or physical swatches of the closest available alternatives in weight, texture, and composition for your approval before proceeding.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">What if my shipment arrives damaged or items are missing? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer">
+                <p>Every shipment is weighed and logged before leaving our facility. If your packages arrive damaged or short, take photos immediately and contact us within 7 days of delivery so we can verify our logs and resolve the issue.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">What if my order is delayed beyond the agreed deadline? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer">
+                <p>We provide a firm completion date when your order is placed. If an unexpected factory delay occurs on our end, we will notify you immediately and, if necessary, expedite the shipping at our expense to minimize the impact on your timeline.</p>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/324-3502874?text=Hi%20Outfitory!%20I%20have%20a%20question." target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        function toggleFAQ(btn) {
+            const answer = btn.nextElementSibling;
+            if (answer.style.maxHeight) { 
+                answer.style.maxHeight = null; 
+            } else { 
+                // Mobile dynamic height fix
+                answer.style.maxHeight = answer.scrollHeight + "px"; 
+            }
+        }
+    </script>
+</body>
+</html>

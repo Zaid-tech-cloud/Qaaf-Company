@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- SEO Meta Tags -->
+    <title>Private Label Clothing & Customization | Qaaf Company</title>
+    <meta name="description" content="End-to-end bespoke clothing customization services. Custom screen printing, 3D puff embroidery, digital sublimation, and private labeling for brands.">
+    <meta name="keywords" content="clothing private label, custom embroidery Sialkot, screen printing factory, sublimation sportswear, clothing tech pack, brand labeling services">
+    <meta name="author" content="Outfitory Manufacturing">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* Base Styling & Overflow Fix */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+        html { -webkit-text-size-adjust: 100%; }
+        body { background-color: #f8f9fa; overflow-x: hidden; width: 100%; }
+        img { max-width: 100%; display: block; }
+
+        /* Consistent Header Styling */
+        .top-bar { background-color: #000; color: #fff; font-size: 12px; text-align: center; padding: 8px 10px; letter-spacing: 1px; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; background-color: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; flex-wrap: wrap; gap: 10px; }
+        .logo { font-size: 28px; font-weight: 700; color: #111; text-decoration: none; letter-spacing: 2px; }
+        .nav-links { display: flex; gap: 30px; flex-wrap: wrap; justify-content: center; align-items: center; }
+        .nav-links a { text-decoration: none; color: #333; font-weight: 600; font-size: 14px; text-transform: uppercase; transition: color 0.3s ease; }
+        .nav-links a:hover, .nav-links a.active { color: #888; border-bottom: 2px solid #000; padding-bottom: 2px; }
+        .header-icons { display: flex; gap: 20px; font-size: 18px; color: #333; cursor: pointer; }
+
+        /* ===== Tablet ===== */
+        @media (max-width: 991px) {
+            header { padding: 18px 4%; }
+            .nav-links { gap: 18px; }
+            .nav-links a { font-size: 13px; }
+        }
+
+        /* Mobile Responsive Header */
+        @media (max-width: 768px) {
+            header { flex-direction: column; padding: 15px 4%; }
+            .nav-links { gap: 12px 15px; margin-top: 10px; font-size: 11px; width: 100%; }
+            .header-icons { display: none; }
+            .logo { font-size: 22px; }
+        }
+
+        @media (max-width: 400px) {
+            .nav-links { gap: 10px 14px; }
+            .nav-links a { font-size: 10.5px; }
+        }
+
+        .page-banner { height: 350px; background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1612423284934-2850a4eaead0?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff; text-align: center; padding: 0 20px; }
+        .page-banner h1 { font-size: 40px; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 10px; }
+        .page-banner p { font-size: 16px; color: #ddd; max-width: 600px; line-height: 1.6; }
+
+        @media (max-width: 991px) {
+            .page-banner { height: 300px; }
+            .page-banner h1 { font-size: 32px; }
+        }
+
+        @media (max-width: 576px) {
+            .page-banner { height: 230px; padding: 0 16px; }
+            .page-banner h1 { font-size: 24px; }
+            .page-banner p { font-size: 13px; }
+        }
+
+        @media (max-width: 360px) {
+            .page-banner h1 { font-size: 20px; }
+        }
+
+        .intro-section { padding: 60px 5%; text-align: center; background: #fff; }
+        .intro-section h2 { font-size: 32px; text-transform: uppercase; margin-bottom: 15px; letter-spacing: 1px; }
+        .intro-section p { color: #666; max-width: 800px; margin: 0 auto; line-height: 1.8; font-size: 15px; }
+
+        @media (max-width: 991px) {
+            .intro-section { padding: 50px 4%; }
+            .intro-section h2 { font-size: 26px; }
+        }
+
+        @media (max-width: 576px) {
+            .intro-section { padding: 40px 4%; }
+            .intro-section h2 { font-size: 22px; }
+            .intro-section p { font-size: 14px; }
+        }
+
+        .custom-services { padding: 40px 5% 80px 5%; background: #fff; }
+        .grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; }
+
+        @media (max-width: 991px) {
+            .custom-services { padding: 20px 4% 60px 4%; }
+            .grid-container { grid-template-columns: repeat(2, 1fr); gap: 30px; }
+        }
+        
+        @media (max-width: 576px) {
+            .custom-services { padding: 20px 4% 60px 4%; }
+            .grid-container { grid-template-columns: 1fr; gap: 25px; }
+        }
+
+        .service-card { text-align: center; transition: 0.3s; padding: 30px 20px; border-radius: 8px; border: 1px solid transparent; display: flex; flex-direction: column; align-items: center; }
+        .service-card:hover { border: 1px solid #eee; box-shadow: 0 10px 30px rgba(0,0,0,0.05); transform: translateY(-5px); }
+        .service-card img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .service-card h3 { font-size: 18px; text-transform: uppercase; margin-bottom: 15px; letter-spacing: 1px; color: #111; }
+        .service-card p { font-size: 14px; color: #666; line-height: 1.6; flex-grow: 1; margin-bottom: 20px; }
+        .service-btn { display: inline-block; padding: 10px 25px; background: #000; color: #fff; text-decoration: none; text-transform: uppercase; font-size: 12px; font-weight: 600; border-radius: 3px; cursor: pointer; transition: 0.3s; }
+        .service-btn:hover { background: #333; }
+
+        @media (max-width: 576px) {
+            .service-card { padding: 25px 15px; }
+            .service-card img { width: 100px; height: 100px; }
+        }
+
+        /* Modal Structure Improvements */
+        .modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.85); backdrop-filter: blur(5px); justify-content: center; align-items: center; padding: 20px; }
+        .modal-content { background: #fff; border-radius: 8px; display: flex; flex-wrap: wrap; max-width: 900px; width: 100%; overflow: hidden; animation: zoomIn 0.3s ease; position: relative; max-height: 90vh; }
+        @keyframes zoomIn { from {transform: scale(0.9); opacity: 0;} to {transform: scale(1); opacity: 1;} }
+        .modal-content img { width: 50%; height: 500px; object-fit: cover; }
+        .modal-info { width: 50%; padding: 40px; display: flex; flex-direction: column; justify-content: center; background-color: #f8f9fa; overflow-y: auto; }
+        .modal-info h3 { font-size: 28px; margin-bottom: 15px; text-transform: uppercase; color: #111; letter-spacing: 1px; }
+        .modal-info p { color: #555; line-height: 1.8; margin-bottom: 30px; font-size: 15px; }
+        .close-btn { position: absolute; top: 15px; right: 25px; font-size: 35px; color: #111; cursor: pointer; transition: 0.3s; z-index: 1001; }
+        .close-btn:hover { color: #ff4757; transform: scale(1.1); }
+        .final-quote-btn { display: inline-block; padding: 15px 30px; background: #000; color: #fff; text-decoration: none; text-transform: uppercase; font-weight: 600; text-align: center; border-radius: 3px; transition: 0.3s; }
+        .final-quote-btn:hover { background: #333; }
+
+        @media (max-width: 991px) {
+            .modal-content { max-width: 90%; }
+            .modal-content img { height: 400px; }
+            .modal-info { padding: 30px; }
+        }
+        
+        @media (max-width: 768px) {
+            .modal { padding: 0; align-items: flex-end; }
+            .modal-content { flex-direction: column; max-height: 90vh; overflow-y: auto; border-radius: 8px 8px 0 0; max-width: 100%; }
+            .modal-content img { width: 100%; height: 220px; }
+            .modal-info { width: 100%; padding: 22px; overflow-y: visible; }
+            .modal-info h3 { font-size: 20px; margin-bottom: 10px; }
+            .modal-info p { font-size: 13px; margin-bottom: 18px; }
+            .close-btn { color: #fff; top: 10px; right: 15px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }
+            .final-quote-btn { width: 100%; text-align: center; padding: 13px 20px; }
+        }
+
+        .techpack-cta { padding: 80px 5%; background-color: #111; color: #fff; text-align: center; }
+        .techpack-cta i { font-size: 50px; margin-bottom: 20px; color: #fff; }
+        .techpack-cta h2 { font-size: 32px; text-transform: uppercase; margin-bottom: 20px; letter-spacing: 2px; }
+        .techpack-cta p { color: #aaa; max-width: 700px; margin: 0 auto 40px auto; line-height: 1.8; font-size: 15px; }
+        .cta-btn { display: inline-block; padding: 15px 40px; background-color: #fff; color: #000; text-decoration: none; font-size: 14px; font-weight: 600; text-transform: uppercase; border-radius: 3px; transition: 0.3s; letter-spacing: 1px; }
+        .cta-btn:hover { background-color: #333; color: #fff; border: 1px solid #333; }
+
+        @media (max-width: 991px) {
+            .techpack-cta { padding: 60px 4%; }
+            .techpack-cta h2 { font-size: 26px; }
+        }
+
+        @media (max-width: 576px) {
+            .techpack-cta { padding: 50px 4%; }
+            .techpack-cta i { font-size: 38px; }
+            .techpack-cta h2 { font-size: 22px; }
+            .techpack-cta p { font-size: 13px; margin-bottom: 30px; }
+            .cta-btn { padding: 12px 26px; font-size: 13px; width: 100%; max-width: 280px; }
+        }
+
+        footer { background-color: #111; color: #fff; padding: 60px 5% 20px 5%; border-top: 1px solid #333; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 40px; }
+        .footer-col h3 { font-size: 20px; margin-bottom: 20px; letter-spacing: 1px; color: #fff; }
+        .footer-col p { color: #999; font-size: 14px; line-height: 1.8; margin-bottom: 15px; word-break: break-word; }
+        .footer-col a { color: #999; text-decoration: none; display: block; margin-bottom: 10px; font-size: 14px; transition: 0.3s; }
+        .footer-col a:hover { color: #fff; }
+        .social-icons { display: flex; gap: 15px; margin-top: 20px; }
+        .social-icons a { width: 35px; height: 35px; background-color: #333; display: flex; justify-content: center; align-items: center; border-radius: 50%; color: #fff; transition: background 0.3s; flex-shrink: 0; }
+        .social-icons a:hover { background-color: #fff; color: #000; }
+        .footer-bottom { text-align: center; padding-top: 20px; border-top: 1px solid #333; color: #777; font-size: 13px; }
+
+        @media (max-width: 768px) {
+            .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 30px; }
+        }
+
+        @media (max-width: 576px) {
+            footer { padding: 40px 5% 20px 5%; }
+            .footer-grid { grid-template-columns: 1fr; gap: 30px; text-align: left; }
+        }
+
+        .whatsapp-float { position: fixed; width: 60px; height: 60px; bottom: 40px; right: 40px; background-color: #25d366; color: #FFF; border-radius: 50px; text-align: center; font-size: 35px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); z-index: 1000; display: flex; justify-content: center; align-items: center; text-decoration: none; transition: transform 0.3s ease; }
+        .whatsapp-float:hover { transform: scale(1.1); color: #fff; }
+        @media (max-width: 768px) { .whatsapp-float { width: 50px; height: 50px; bottom: 20px; right: 20px; font-size: 28px; } }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">WORLDWIDE SHIPPING AVAILABLE | PREMIUM MANUFACTURING</div>
+
+    <header>
+        <a href="index.html" class="logo">Qaaf Company</a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="sports-wear.html">Sports Wear</a>
+            <a href="casual-wear.html">Casual Wear</a>
+            <a href="customization.html" class="active">Customization</a>
+            <a href="about.html">About Us</a>
+        </nav>
+        <div class="header-icons">
+            <i class="fas fa-search"></i>
+            <i class="far fa-user"></i>
+            <i class="fas fa-shopping-cart"></i>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <h1>Private Label & Customization</h1>
+        <p>End-to-end bespoke manufacturing services. We turn your concepts and tech packs into market-ready apparel.</p>
+    </section>
+
+    <!-- Product/Service View Modal (Popup) -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modalImg" src="" alt="Service View">
+            <div class="modal-info">
+                <h3 id="modalTitle">Service Title</h3>
+                <p id="modalDesc">Detailed description will appear here...</p>
+                <a href="index.html#contact" class="final-quote-btn">Discuss Your Project</a>
+            </div>
+        </div>
+    </div>
+
+    <section class="intro-section">
+        <h2>Your Brand, Your Rules</h2>
+        <p>We understand that the details make the brand. From custom woven labels to advanced 3D puff embroidery, our state-of-the-art facility provides complete customization options to ensure your garments stand out in the global market.</p>
+    </section>
+
+   <section class="custom-services">
+    <div class="grid-container">
+        
+        <!-- Service 1: Custom Printing -->
+        <div class="service-card">
+            <img src="images/custom-printing.jpeg" alt="Screen Printing" loading="lazy">
+            <h3>Custom Printing</h3>
+            <p>High-quality Screen Printing, DTF, and Silicone heat transfers. Durable prints that withstand extreme washing.</p>
+            <a class="service-btn" onclick="openModal('images/custom-printing.jpeg', 'Custom Printing Services', 'We offer a wide variety of printing techniques including Plastisol, Water-based, High-density (3D), DTG, and DTF printing. Our prints are tested for durability and extreme washing to ensure your brand logo never cracks or fades.')">View Details</a>
+        </div>
+
+        <!-- Service 2: Premium Embroidery -->
+        <div class="service-card">
+            <img src="images/premium-embroidery.jpeg" alt="Embroidery" loading="lazy">
+            <h3>Premium Embroidery</h3>
+            <p>Computerized multi-color embroidery, 3D Puff embroidery, and Chenille patches for premium hoodies.</p>
+            <a class="service-btn" onclick="openModal('images/premium-embroidery.jpeg', 'Premium Embroidery', 'Using state-of-the-art multi-head embroidery machines, we provide precise and intricate stitching. We specialize in flat embroidery, 3D puff embroidery for hoodies and caps, and custom chenille patches for that premium vintage look.')">View Details</a>
+        </div>
+
+        <!-- Service 3: Sublimation -->
+        <div class="service-card">
+            <img src="images/sublimation-printing.jpeg" alt="Sublimation" loading="lazy">
+            <h3>Sublimation</h3>
+            <p>Edge-to-edge all-over digital sublimation printing. Perfect for activewear with zero color fading.</p>
+            <a class="service-btn" onclick="openModal('images/sublimation-printing.jpeg', 'Digital Sublimation', 'Ideal for polyester-based activewear and sports kits. Our sublimation process ensures edge-to-edge printing with zero color bleeding. The ink fuses with the fabric, keeping it lightweight and highly breathable.')">View Details</a>
+        </div>
+
+        <!-- Service 4: Private Labeling -->
+        <div class="service-card">
+            <img src="images/private-labeling.jpeg" alt="Private Labeling" loading="lazy">
+            <h3>Private Labeling</h3>
+            <p>Custom woven neck tags, printed care labels, and custom polybag packaging for a retail-ready finish.</p>
+            <a class="service-btn" onclick="openModal('images/private-labeling.jpeg', 'Private Labeling', 'Make the garments truly yours. We offer end-to-end private labeling services including custom woven neck tags, printed wash care labels, premium hang-tags, and customized frosted zip-lock polybags ready for retail shelves.')">View Details</a>
+        </div>
+
+    </div>
+</section>
+    <section class="techpack-cta">
+        <i class="fas fa-file-signature"></i>
+        <h2>Have a Tech Pack Ready?</h2>
+        <p>Send us your tech packs, design mockups, or reference images. Our sampling department will review your requirements and provide you with a precise quote and sampling timeline within 24 hours.</p>
+        <a href="index.html#contact" class="cta-btn">Submit Your Design</a>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Qaaf Company</h3>
+                <p>A premium clothing manufacturing factory based in the hub of textiles. We specialize in custom sports and casual wear for global brands.</p>
+                <div class="social-icons">
+    <!-- Instagram Link -->
+    <a href="https://www.instagram.com/qaafcompany/" target="_blank" title="Instagram">
+        <i class="fab fa-instagram"></i>
+    </a>
+    <!-- Threads Link -->
+    <a href="https://www.threads.net/@qaafcompany" target="_blank" title="Threads">
+        <i class="fa-brands fa-threads"></i>
+    </a>
+</div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="customization.html">Customization Services</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="footer-col">
+                <h3>Categories</h3>
+                <a href="sports-wear.html">Sports Wear</a>
+                <a href="casual-wear.html">Casual Wear</a>
+                <a href="#">Team Uniforms</a>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Sialkot 51310, Punjab, Pakistan</p>
+                <p><i class="fas fa-envelope"></i> contactqaaf@gmail.com</p>
+                <p><i class="fas fa-phone-alt"></i> +92 324-3502874</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Qaaf Company Manufacturing. All Rights Reserved.
+        </div>
+    </footer>
+
+   <a href="https://wa.me/923243502874?text=Hi%20Qaaf%20Company!%20I%20want%20to%20know%20about%20your%20Private%20Labeling%20and%20Customization%20services." target="_blank" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+    <script>
+        const modal = document.getElementById("productModal");
+        const modalImg = document.getElementById("modalImg");
+        const modalTitle = document.getElementById("modalTitle");
+        const modalDesc = document.getElementById("modalDesc");
+        const closeBtn = document.querySelector(".close-btn");
+
+        function openModal(imgSrc, title, desc) {
+            modalImg.src = imgSrc;
+            modalTitle.innerText = title;
+            modalDesc.innerHTML = desc;
+            modal.style.display = "flex";
+        }
+
+        closeBtn.onclick = function() { modal.style.display = "none"; }
+        window.onclick = function(event) { if (event.target == modal) { modal.style.display = "none"; } }
+    </script>
+</body>
+</html>

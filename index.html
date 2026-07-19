@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- SEO Meta Tags -->
+    <title>Qaaf Company | Premium Custom Clothing Manufacturer in Sialkot</title>
+    <meta name="description" content="Outfitory is a premium custom clothing manufacturer in Sialkot, Pakistan. We specialize in sports wear, casual wear, and private label manufacturing for global brands.">
+    <meta name="keywords" content="custom clothing manufacturer, Sialkot factory, private label clothing, sportswear supplier, tech pack manufacturing, clothing vendor, wholesale apparel Pakistan">
+    <meta name="author" content="QAAF COMPANY Manufacturing">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* Base Styling & Overflow Fix */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+        html { -webkit-text-size-adjust: 100%; }
+        body { background-color: #f8f9fa; overflow-x: hidden; width: 100%; }
+        img { max-width: 100%; display: block; }
+
+        /* Consistent Header Styling */
+        .top-bar { background-color: #000; color: #fff; font-size: 12px; text-align: center; padding: 8px 10px; letter-spacing: 1px; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 18px 5%; background-color: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; flex-wrap: wrap; gap: 10px; }
+        .logo { font-size: 26px; font-weight: 700; color: #111; text-decoration: none; letter-spacing: 2px; }
+        .nav-toggle { display: none; background: none; border: none; font-size: 24px; color: #111; cursor: pointer; }
+        .nav-links { display: flex; gap: 28px; flex-wrap: wrap; justify-content: center; align-items: center; }
+        .nav-links a { text-decoration: none; color: #333; font-weight: 600; font-size: 14px; text-transform: uppercase; transition: color 0.3s ease; }
+        .nav-links a:hover, .nav-links a.active { color: #888; border-bottom: 2px solid #000; padding-bottom: 2px; }
+        .header-icons { display: flex; gap: 20px; font-size: 18px; color: #333; cursor: pointer; }
+
+        /* ===== Tablet ===== */
+        @media (max-width: 991px) {
+            header { padding: 16px 4%; }
+            .nav-links { gap: 18px; }
+            .nav-links a { font-size: 13px; }
+        }
+
+        /* ===== Mobile Responsive Header ===== */
+        @media (max-width: 768px) {
+            header { flex-direction: column; padding: 14px 4%; }
+            .nav-links { gap: 14px 18px; margin-top: 8px; font-size: 11px; width: 100%; }
+            .header-icons { display: none; }
+            .logo { font-size: 22px; }
+        }
+
+        @media (max-width: 400px) {
+            .nav-links { gap: 10px 14px; }
+            .nav-links a { font-size: 10.5px; }
+        }
+
+        .hero { min-height: 80vh; background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: #fff; padding: 40px 20px; }
+        .hero h1 { font-size: 50px; font-weight: 700; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px; line-height: 1.2; }
+        .hero p { font-size: 18px; margin-bottom: 30px; max-width: 600px; line-height: 1.6; }
+        .btn { padding: 15px 40px; background-color: #fff; color: #000; text-decoration: none; font-weight: 600; font-size: 14px; text-transform: uppercase; border-radius: 3px; transition: all 0.3s ease; cursor: pointer; border: 1px solid #fff; display: inline-block; }
+        .btn:hover { background-color: #000; color: #fff; }
+        .btn-dark { background-color: #000; color: #fff; border: 1px solid #000; width: 100%; margin-top: 10px; }
+        .btn-dark:hover { background-color: #333; border: 1px solid #333; }
+
+        @media (max-width: 991px) {
+            .hero h1 { font-size: 40px; }
+            .hero p { font-size: 16px; }
+        }
+
+        @media (max-width: 576px) {
+            .hero { min-height: 60vh; padding: 30px 16px; }
+            .hero h1 { font-size: 26px; margin-bottom: 15px; }
+            .hero p { font-size: 14px; margin-bottom: 20px; }
+            .btn { padding: 12px 26px; font-size: 13px; width: 100%; max-width: 280px; }
+        }
+
+        @media (max-width: 360px) {
+            .hero h1 { font-size: 22px; }
+        }
+
+        .products-section { padding: 80px 5%; text-align: center; }
+        .products-section h2 { font-size: 36px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 2px; }
+        .products-section p { color: #666; margin-bottom: 50px; font-size: 16px; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+
+        @media (max-width: 991px) {
+            .products-section { padding: 60px 4%; }
+            .product-grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+        }
+        
+        @media (max-width: 576px) {
+            .products-section { padding: 50px 4%; }
+            .products-section h2 { font-size: 24px; }
+            .products-section p { margin-bottom: 30px; font-size: 14px; }
+            .product-grid { grid-template-columns: 1fr; gap: 22px; }
+        }
+
+        .product-card { background: #fff; padding: 20px; border-radius: 5px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s ease; text-align: left; }
+        .product-card:hover { transform: translateY(-10px); box-shadow: 0 8px 25px rgba(0,0,0,0.1); }
+        .product-card img { width: 100%; height: 350px; object-fit: cover; border-radius: 5px; margin-bottom: 20px; }
+        
+        @media (max-width: 768px) {
+            .product-card img { height: 300px; }
+        }
+
+        @media (max-width: 576px) {
+            .product-card img { height: 260px; }
+            .product-card h3 { font-size: 19px; }
+        }
+
+        .product-card h3 { font-size: 22px; margin-bottom: 10px; color: #111; }
+        .product-card .explore-link { display: inline-block; margin-top: 10px; color: #000; text-decoration: none; font-weight: 600; border-bottom: 2px solid #000; padding-bottom: 2px; text-transform: uppercase; font-size: 12px; letter-spacing: 1px; }
+
+        .process-section { padding: 80px 5%; background-color: #fff; text-align: center; }
+        .process-section h2 { font-size: 36px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 2px; }
+        .process-section p.subtitle { color: #666; margin-bottom: 50px; font-size: 16px; }
+        .process-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; margin-top: 40px; }
+
+        @media (max-width: 991px) {
+            .process-section { padding: 60px 4%; }
+            .process-grid { grid-template-columns: repeat(2, 1fr); gap: 30px; }
+        }
+        
+        @media (max-width: 576px) {
+            .process-section { padding: 50px 4%; }
+            .process-section h2 { font-size: 24px; }
+            .process-section p.subtitle { margin-bottom: 30px; font-size: 14px; }
+            .process-grid { grid-template-columns: 1fr; gap: 30px; margin-top: 20px; }
+        }
+
+        .process-step { padding: 20px; }
+        .process-step i { font-size: 40px; color: #000; margin-bottom: 20px; background-color: #f8f9fa; padding: 25px; border-radius: 50%; transition: all 0.3s ease; }
+        .process-step:hover i { background-color: #000; color: #fff; }
+        .process-step h4 { font-size: 18px; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px; }
+        .process-step p { color: #777; font-size: 14px; line-height: 1.6; }
+
+        @media (max-width: 576px) {
+            .process-step i { font-size: 32px; padding: 20px; }
+        }
+
+        .contact-section { padding: 80px 5%; background-color: #f8f9fa; display: flex; justify-content: center; align-items: center; flex-direction: column; }
+        .contact-container { background: #fff; padding: 40px; border-radius: 5px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); width: 100%; max-width: 700px; text-align: center; }
+        .contact-container h2 { font-size: 32px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px; }
+        .contact-container p { color: #666; margin-bottom: 30px; font-size: 15px; }
+        .form-group { display: flex; gap: 20px; margin-bottom: 20px; }
+        .form-group input, .contact-form textarea { width: 100%; padding: 15px; border: 1px solid #ddd; border-radius: 3px; font-size: 14px; outline: none; transition: border 0.3s ease; }
+        .form-group input:focus, .contact-form textarea:focus { border-color: #000; }
+        .contact-form textarea { margin-bottom: 20px; resize: vertical; }
+        .file-label { font-size: 13px; font-weight: 600; display: block; margin-bottom: 8px; text-transform: uppercase; color: #111; }
+        .file-input { padding: 12px; background: #fff; width: 100%; border: 1px solid #ddd; border-radius: 3px; font-size: 13px; }
+
+        @media (max-width: 768px) {
+            .contact-container { max-width: 90%; }
+        }
+
+        @media (max-width: 576px) {
+            .contact-section { padding: 50px 4%; }
+            .contact-container { padding: 25px 20px; }
+            .contact-container h2 { font-size: 22px; }
+            .contact-container p { font-size: 13px; margin-bottom: 20px; }
+            .form-group { flex-direction: column; gap: 15px; margin-bottom: 15px; }
+            .form-group input, .contact-form textarea { padding: 12px; font-size: 13px; }
+        }
+
+        footer { background-color: #111; color: #fff; padding: 60px 5% 20px 5%; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 40px; }
+        .footer-col h3 { font-size: 20px; margin-bottom: 20px; letter-spacing: 1px; color: #fff; }
+        .footer-col p { color: #999; font-size: 14px; line-height: 1.8; margin-bottom: 15px; word-break: break-word; }
+        .footer-col a { color: #999; text-decoration: none; display: block; margin-bottom: 10px; font-size: 14px; transition: color 0.3s; }
+        .footer-col a:hover { color: #fff; }
+        .social-icons { display: flex; gap: 15px; margin-top: 20px; }
+        .social-icons a { width: 35px; height: 35px; background-color: #333; display: flex; justify-content: center; align-items: center; border-radius: 50%; color: #fff; transition: background 0.3s; flex-shrink: 0; }
+        .social-icons a:hover { background-color: #fff; color: #000; }
+        .footer-bottom { text-align: center; padding-top: 20px; border-top: 1px solid #333; color: #777; font-size: 13px; }
+
+        @media (max-width: 768px) {
+            .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 30px; }
+        }
+
+        @media (max-width: 576px) {
+            footer { padding: 40px 5% 20px 5%; }
+            .footer-grid { grid-template-columns: 1fr; gap: 30px; text-align: left; }
+        }
+
+        .whatsapp-float { position: fixed; width: 60px; height: 60px; bottom: 40px; right: 40px; background-color: #25d366; color: #FFF; border-radius: 50px; text-align: center; font-size: 35px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); z-index: 1000; display: flex; justify-content: center; align-items: center; text-decoration: none; transition: transform 0.3s ease; }
+        .whatsapp-float:hover { transform: scale(1.1); color: #fff; }
+        @media (max-width: 768px) { .whatsapp-float { width: 50px; height: 50px; bottom: 20px; right: 20px; font-size: 28px; } }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">WORLDWIDE SHIPPING AVAILABLE | PREMIUM MANUFACTURING</div>
+
+    <header>
+        <a href="index.html" class="logo">Qaaf Company</a>
+        <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="sports-wear.html">Sports Wear</a>
+            <a href="casual-wear.html">Casual Wear</a>
+            <a href="customization.html">Customization</a>
+            <a href="about.html">About Us</a>
+        </nav>
+        <div class="header-icons">
+            <i class="fas fa-search"></i>
+            <i class="far fa-user"></i>
+            <i class="fas fa-shopping-cart"></i>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Your Brand, Our Expertise</h1>
+        <p>Elevate your clothing brand with our state-of-the-art manufacturing facility. From sampling to bulk production, we deliver excellence.</p>
+        <a href="#contact" class="btn">Get a Quote</a>
+    </section>
+
+    <section class="products-section">
+        <h2>Our Premium Categories</h2>
+        <p>Expertly crafted apparel, exported globally.</p>
+        <div class="product-grid">
+            <!-- Category 1: Sports Wear -->
+            <div class="product-card">
+                <img src="images/sports-wear.jpeg" alt="Sports Wear" loading="lazy">
+                <h3>Sports Wear</h3>
+                <p style="color: #777; font-size: 14px; margin-bottom: 15px;">High-performance athletic fabrics, team uniforms, and activewear engineered for peak performance.</p>
+                <a href="sports-wear.html" class="explore-link">Explore Collection</a>
+            </div>
+            
+            <!-- Category 2: Casual Wear -->
+            <div class="product-card">
+                <img src="images/casual-wear.jpeg" alt="Casual Wear" loading="lazy">
+                <h3>Casual Wear</h3>
+                <p style="color: #777; font-size: 14px; margin-bottom: 15px;">Premium quality hoodies, tracksuits, and t-shirts tailored with premium cotton blends.</p>
+                <a href="casual-wear.html" class="explore-link">Explore Collection</a>
+            </div>
+            
+            <!-- Category 3: Customization -->
+            <div class="product-card">
+                <img src="images/custom-printing.jpeg" alt="Screen Printing" loading="lazy">
+                <h3>Customization</h3>
+                <p style="color: #777; font-size: 14px; margin-bottom: 15px;">End-to-end private labeling, custom tags, embroidery, and bespoke bulk production services.</p>
+                <a href="customization.html" class="explore-link">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="process-section">
+        <h2>Our Manufacturing Process</h2>
+        <p class="subtitle">From concept to global export, we ensure quality at every single step.</p>
+        <div class="process-grid">
+            <div class="process-step">
+                <i class="fas fa-drafting-compass"></i>
+                <h4>1. Design & Sampling</h4>
+                <p>We bring your ideas to life with precision tech packs, fabric sourcing, and physical prototypes for your approval.</p>
+            </div>
+            <div class="process-step">
+                <i class="fas fa-cut"></i>
+                <h4>2. Cutting & Stitching</h4>
+                <p>Utilizing advanced machinery, our skilled craftsmen cut and stitch garments with absolute precision and durability.</p>
+            </div>
+            <div class="process-step">
+                <i class="fas fa-check-circle"></i>
+                <h4>3. Quality Control</h4>
+                <p>Every single garment goes through strict AQL quality checks to ensure zero defects before leaving our facility.</p>
+            </div>
+            <div class="process-step">
+                <i class="fas fa-shipping-fast"></i>
+                <h4>4. Packaging & Export</h4>
+                <p>Custom branded packaging and reliable worldwide shipping straight from our factory to your warehouse.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+    <div class="contact-container">
+        <h2>Request A Free Quote</h2>
+        <p>Ready to start your clothing line? Send us your details and our team will get back to you within 24 hours.</p>
+        
+        <!-- Tabdeeli: enctype="multipart/form-data" add kiya hai -->
+        <form action="mail.php" method="POST" enctype="multipart/form-data" class="contact-form">
+            <div class="form-group">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+                <input type="text" name="company" placeholder="Brand / Company Name" required>
+                <input type="text" name="country" placeholder="Country" required>
+            </div>
+            
+            <!-- Tabdeeli: File upload field add ki hai jisme 20MB ki input instruction hai -->
+            <div class="form-group" style="margin-bottom: 20px; text-align: left;">
+                <label class="file-label" for="tech_file">
+                    Upload Tech Pack / Design (Optional, Max 20MB):
+                </label>
+                <input type="file" id="tech_file" name="tech_file" class="file-input">
+            </div>
+
+            <textarea name="requirements" rows="5" placeholder="Tell us about your requirements (Products, Quantity, Fabric, etc.)" required></textarea>
+            <button type="submit" class="btn btn-dark">Submit Inquiry</button>
+        </form>
+    </div>
+</section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Qaaf Company</h3>
+                <p>A premium clothing manufacturing factory based in the hub of textiles. We specialize in custom sports and casual wear for global brands.</p>
+                <div class="social-icons">
+    <!-- Instagram Link -->
+    <a href="https://www.instagram.com/qaafcompany/" target="_blank" title="Instagram">
+        <i class="fab fa-instagram"></i>
+    </a>
+    <!-- Threads Link -->
+    <a href="https://www.threads.net/@qaafcompany" target="_blank" title="Threads">
+        <i class="fa-brands fa-threads"></i>
+    </a>
+</div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="customization.html">Customization Services</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="footer-col">
+                <h3>Categories</h3>
+                <a href="sports-wear.html">Sports Wear</a>
+                <a href="casual-wear.html">Casual Wear</a>
+                <a href="#">Team Uniforms</a>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Sialkot 51310, Punjab, Pakistan</p>
+                <p><i class="fas fa-envelope"></i> contactqaaf@gmail.com</p>
+                <p><i class="fas fa-phone-alt"></i> +92 324-3502874</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Qaaf Company Manufacturing. All Rights Reserved.
+        </div>
+    </footer>
+
+    <a href="https://wa.me/923243502874?text=Hi%20Qaaf%20Company!%20I%20want%20to%20discuss%20a%20clothing%20manufacturing%20project." target="_blank" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>

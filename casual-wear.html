@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- SEO Meta Tags -->
+    <title>Casual Wear & Streetwear Manufacturer | Qaaf Company</title>
+    <meta name="description" content="Premium streetwear and casual wear manufacturer. Essential blank tees, heavyweight hoodies, and custom fleece sweatpants exported globally from Sialkot.">
+    <meta name="keywords" content="casual wear manufacturer, heavyweight hoodies supplier, streetwear factory, custom blank tees Sialkot, clothing vendor, wholesale casual wear">
+    <meta name="author" content="Outfitory Manufacturing">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* Base Styling & Overflow Fix */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+        body { background-color: #f8f9fa; overflow-x: hidden; }
+
+        /* Consistent Header Styling */
+        .top-bar { background-color: #000; color: #fff; font-size: 12px; text-align: center; padding: 8px 0; letter-spacing: 1px; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; background-color: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
+        .logo { font-size: 28px; font-weight: 700; color: #111; text-decoration: none; letter-spacing: 2px; }
+        .nav-links { display: flex; gap: 30px; flex-wrap: wrap; justify-content: center; }
+        .nav-links a { text-decoration: none; color: #333; font-weight: 600; font-size: 14px; text-transform: uppercase; transition: color 0.3s ease; }
+        .nav-links a:hover, .nav-links a.active { color: #888; border-bottom: 2px solid #000; padding-bottom: 2px; }
+        .header-icons { display: flex; gap: 20px; font-size: 18px; color: #333; cursor: pointer; }
+
+        /* Mobile Responsive Header */
+        @media (max-width: 768px) {
+            header { flex-direction: column; padding: 15px; }
+            .nav-links { gap: 15px; margin-top: 10px; font-size: 11px; }
+            .header-icons { display: none; }
+        }
+
+        .page-banner { height: 350px; background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff; text-align: center; padding: 0 20px; }
+        .page-banner h1 { font-size: 40px; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 10px; }
+        .page-banner p { font-size: 16px; color: #ddd; max-width: 600px; }
+
+        @media (max-width: 576px) {
+            .page-banner { height: 250px; }
+            .page-banner h1 { font-size: 28px; }
+            .page-banner p { font-size: 14px; }
+        }
+
+        .best-sellers { padding: 80px 5%; background-color: #111; color: #fff; text-align: center; }
+        .best-sellers h2 { font-size: 32px; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 10px; }
+        .best-sellers p.sub-heading { color: #aaa; margin-bottom: 50px; font-size: 15px; }
+        .bs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        
+        @media (max-width: 576px) {
+            .best-sellers { padding: 50px 4%; }
+            .best-sellers h2 { font-size: 24px; }
+            .bs-grid { grid-template-columns: 1fr; gap: 20px; }
+        }
+
+        .bs-card { background: #1a1a1a; border-radius: 8px; overflow: hidden; position: relative; text-align: left; transition: 0.4s; border: 1px solid #333; }
+        .bs-card:hover { transform: translateY(-10px); box-shadow: 0 10px 30px rgba(255,255,255,0.08); border-color: #555; }
+        .badge { position: absolute; top: 15px; left: 15px; background: #ff4757; color: #fff; padding: 6px 12px; font-size: 11px; font-weight: 700; border-radius: 3px; letter-spacing: 1px; z-index: 2; text-transform: uppercase; box-shadow: 0 2px 10px rgba(255, 71, 87, 0.3); }
+        .img-wrapper { width: 100%; height: 350px; overflow: hidden; }
+        .img-wrapper img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+        .bs-card:hover .img-wrapper img { transform: scale(1.1); }
+        
+        @media (max-width: 576px) {
+            .img-wrapper { height: 280px; }
+        }
+
+        .bs-info { padding: 25px; }
+        .bs-info h4 { font-size: 20px; margin-bottom: 10px; text-transform: uppercase; color: #fff; letter-spacing: 1px; }
+        .bs-info p { color: #888; font-size: 13px; margin-bottom: 25px; line-height: 1.6; }
+        .bs-btn { display: inline-block; padding: 12px 25px; background: transparent; color: #fff; border: 1px solid #fff; text-transform: uppercase; font-size: 12px; font-weight: 600; text-decoration: none; transition: 0.3s; border-radius: 3px; letter-spacing: 1px; cursor: pointer; }
+        .bs-btn:hover { background: #fff; color: #000; }
+
+        .category-products { padding: 80px 5%; text-align: center; background-color: #f8f9fa; }
+        .category-products h2 { font-size: 32px; text-transform: uppercase; margin-bottom: 40px; letter-spacing: 2px; }
+        .grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+
+        @media (max-width: 576px) {
+            .category-products { padding: 50px 4%; }
+            .category-products h2 { font-size: 24px; margin-bottom: 30px; }
+            .grid-container { grid-template-columns: 1fr; gap: 20px; }
+        }
+
+        .item-card { background: #fff; padding: 20px; border-radius: 5px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); text-align: left; transition: 0.3s; display: flex; flex-direction: column; }
+        .item-card:hover { transform: translateY(-8px); box-shadow: 0 8px 25px rgba(0,0,0,0.1); }
+        .item-card img { width: 100%; height: 280px; object-fit: cover; border-radius: 4px; margin-bottom: 15px; }
+        .item-card h4 { font-size: 20px; margin-bottom: 10px; color: #111; text-transform: uppercase; }
+        .item-card p.material { font-size: 14px; color: #555; margin-bottom: 20px; line-height: 1.6; flex-grow: 1; }
+        .inquiry-btn { display: block; text-align: center; padding: 12px; background-color: #000; color: #fff; text-decoration: none; font-size: 13px; font-weight: 600; text-transform: uppercase; border: 1px solid #000; transition: 0.3s; border-radius: 3px; cursor: pointer; }
+        .inquiry-btn:hover { background-color: #fff; color: #000; }
+
+        /* Modal Responsive Enhancements */
+        .modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.85); backdrop-filter: blur(5px); justify-content: center; align-items: center; padding: 20px; }
+        .modal-content { background: #fff; border-radius: 8px; display: flex; flex-wrap: wrap; max-width: 900px; width: 100%; overflow: hidden; animation: zoomIn 0.3s ease; position: relative; max-height: 90vh; }
+        @keyframes zoomIn { from {transform: scale(0.9); opacity: 0;} to {transform: scale(1); opacity: 1;} }
+        .modal-content img { width: 50%; height: 500px; object-fit: cover; }
+        .modal-info { width: 50%; padding: 40px; display: flex; flex-direction: column; justify-content: center; background-color: #f8f9fa; overflow-y: auto; }
+        .modal-info h3 { font-size: 28px; margin-bottom: 15px; text-transform: uppercase; color: #111; letter-spacing: 1px; }
+        .modal-info p { color: #555; line-height: 1.8; margin-bottom: 30px; font-size: 15px; }
+        .close-btn { position: absolute; top: 15px; right: 25px; font-size: 35px; color: #111; cursor: pointer; transition: 0.3s; z-index: 1001; }
+        .close-btn:hover { color: #ff4757; transform: scale(1.1); }
+        .final-quote-btn { display: inline-block; padding: 15px 30px; background: #000; color: #fff; text-decoration: none; text-transform: uppercase; font-weight: 600; text-align: center; border-radius: 3px; transition: 0.3s; }
+        .final-quote-btn:hover { background: #333; }
+        
+        @media (max-width: 768px) {
+            .modal-content { flex-direction: column; max-height: 85vh; overflow-y: auto; }
+            .modal-content img { width: 100%; height: 250px; }
+            .modal-info { width: 100%; padding: 25px; overflow-y: visible; }
+            .modal-info h3 { font-size: 22px; margin-bottom: 10px; }
+            .modal-info p { font-size: 14px; margin-bottom: 20px; }
+            .close-btn { color: #fff; top: 10px; right: 15px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }
+        }
+
+        footer { background-color: #111; color: #fff; padding: 60px 5% 20px 5%; border-top: 1px solid #333; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 40px; }
+        .footer-col h3 { font-size: 20px; margin-bottom: 20px; letter-spacing: 1px; color: #fff; }
+        .footer-col p { color: #999; font-size: 14px; line-height: 1.8; margin-bottom: 15px; }
+        .footer-col a { color: #999; text-decoration: none; display: block; margin-bottom: 10px; font-size: 14px; transition: 0.3s; }
+        .footer-col a:hover { color: #fff; }
+        .social-icons { display: flex; gap: 15px; margin-top: 20px; }
+        .social-icons a { width: 35px; height: 35px; background-color: #333; display: flex; justify-content: center; align-items: center; border-radius: 50%; color: #fff; transition: background 0.3s; }
+        .social-icons a:hover { background-color: #fff; color: #000; }
+        .footer-bottom { text-align: center; padding-top: 20px; border-top: 1px solid #333; color: #777; font-size: 13px; }
+
+        @media (max-width: 576px) {
+            footer { padding: 40px 5% 20px 5%; }
+            .footer-grid { gap: 30px; }
+        }
+
+        .whatsapp-float { position: fixed; width: 60px; height: 60px; bottom: 40px; right: 40px; background-color: #25d366; color: #FFF; border-radius: 50px; text-align: center; font-size: 35px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); z-index: 1000; display: flex; justify-content: center; align-items: center; text-decoration: none; transition: transform 0.3s ease; }
+        .whatsapp-float:hover { transform: scale(1.1); color: #fff; }
+        @media (max-width: 768px) { .whatsapp-float { width: 50px; height: 50px; bottom: 20px; right: 20px; font-size: 28px; } }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">WORLDWIDE SHIPPING AVAILABLE | PREMIUM MANUFACTURING</div>
+
+    <header>
+        <a href="index.html" class="logo">Qaaf Company</a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="sports-wear.html">Sports Wear</a>
+            <a href="casual-wear.html" class="active">Casual Wear</a>
+            <a href="customization.html">Customization</a>
+            <a href="about.html">About Us</a>
+        </nav>
+        <div class="header-icons">
+            <i class="fas fa-search"></i>
+            <i class="far fa-user"></i>
+            <i class="fas fa-shopping-cart"></i>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <h1>Casual Wear Collection</h1>
+        <p>Everyday essentials crafted with premium cotton blends and superior stitching.</p>
+    </section>
+
+    <!-- Product View Modal (Popup) -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modalImg" src="" alt="Product View">
+            <div class="modal-info">
+                <h3 id="modalTitle">Product Title</h3>
+                <p id="modalDesc">Detailed description will appear here...</p>
+                <a href="index.html#contact" class="final-quote-btn">Get Quote For This</a>
+            </div>
+        </div>
+    </div>
+
+    <section class="best-sellers">
+        <h2><i class="fas fa-fire" style="color: #ff4757; margin-right: 10px;"></i> Trending Streetwear</h2>
+        <p class="sub-heading">Our most demanded everyday apparel, manufactured for modern clothing brands.</p>
+        
+        <div class="bs-grid">
+            <!-- Category 1: Custom T-shirts -->
+            <div class="bs-card">
+                <div class="badge">Top Rated</div>
+                <div class="img-wrapper">
+                    <img src="images/custom-tshirts.jpg" alt="Custom T-shirts" loading="lazy">
+                </div>
+                <div class="bs-info">
+                    <h4>Custom T-shirts</h4>
+                    <p>100% Combed ringspun cotton. Ultra-soft feel, pre-shrunk fabric perfect for custom brand labeling.</p>
+                    <a class="bs-btn" onclick="openModal('images/custom-tshirts.jpg', 'Custom T-shirts', '100% Combed ringspun cotton. Ultra-soft feel, pre-shrunk fabric, perfect for screen printing, DTF, and custom brand labeling. Available in multiple weights and over 20 colors.')">View Product</a>
+                </div>
+            </div>
+
+            <!-- Category 2: Heavyweight Hoodies -->
+            <div class="bs-card">
+                <div class="badge">Hot Seller</div>
+                <div class="img-wrapper">
+                    <img src="images/heavyweight-hoodies.jpg" alt="Heavyweight Hoodies" loading="lazy">
+                </div>
+                <div class="bs-info">
+                    <h4>Heavyweight Hoodies</h4>
+                    <p>400GSM Premium French Terry cotton. Features an oversized fit, drop shoulders, and double-lined hood.</p>
+                    <a class="bs-btn" onclick="openModal('images/heavyweight-hoodies.jpg', 'Heavyweight Hoodies', '400GSM Premium French Terry cotton. Features an oversized fit, drop shoulders, and double-lined hood for that perfect streetwear look. Perfect for custom embroidery and puff printing.')">View Product</a>
+                </div>
+            </div>
+
+            <!-- Category 3: Windbreakers -->
+            <div class="bs-card">
+                <div class="badge">Premium</div>
+                <div class="img-wrapper">
+                    <img src="images/windbreakers.jpg" alt="Windbreakers" loading="lazy">
+                </div>
+                <div class="bs-info">
+                    <h4>Windbreakers</h4>
+                    <p>Lightweight, water-resistant matte nylon shell with breathable mesh lining and adjustable toggles.</p>
+                    <a class="bs-btn" onclick="openModal('images/windbreakers.jpg', 'Windbreakers', 'Lightweight, water-resistant matte nylon shell with breathable mesh lining, waterproof zippers, and adjustable waist toggles. Fully customizable for technical outerwear and streetwear collections.')">View Product</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="category-products">
+        <h2>Explore Full Catalog</h2>
+        <div class="grid-container">
+            <!-- Category 1: Sweatshirts -->
+            <div class="item-card">
+                <img src="images/sweatshirts.jpg" alt="Sweatshirts" loading="lazy">
+                <h4>Sweatshirts</h4>
+                <p class="material"><strong>Fabric:</strong> 360GSM Cotton Fleece<br><br><strong>Features:</strong> Ribbed crewneck, Relaxed streetwear fit.</p>
+                <a class="inquiry-btn" onclick="openModal('images/sweatshirts.jpg', 'Sweatshirts', '<strong>Fabric:</strong> 360GSM Premium Cotton Fleece<br><br><strong>Features:</strong> Heavyweight knit, ribbed cuffs and waistband, relaxed fit. Ideal for high-density screen printing, custom labels, and embroidery.')">View Product</a>
+            </div>
+            
+            <!-- Category 2: Custom Jackets -->
+            <div class="item-card">
+                <img src="images/custom-jackets.jpg" alt="Custom Jackets" loading="lazy">
+                <h4>Custom Jackets</h4>
+                <p class="material"><strong>Fabric:</strong> Premium Twill / Canvas Shell<br><br><strong>Features:</strong> Heavy-duty hardware, Satin inner lining.</p>
+                <a class="inquiry-btn" onclick="openModal('images/custom-jackets.jpg', 'Custom Jackets', '<strong>Fabric:</strong> Premium Twill or Heavy Canvas Shell<br><br><strong>Features:</strong> Quilted or satin lining, industrial metallic zippers, utility pockets. Fully customizable silhouette, cut-and-sewn panel configurations, and chenille patch options.')">View Product</a>
+            </div>
+            
+            <!-- Category 3: Shorts -->
+            <div class="item-card">
+                <img src="images/streetwear-shorts.jpeg" alt="Shorts" loading="lazy">
+                <h4>Shorts</h4>
+                <p class="material"><strong>Fabric:</strong> Heavy French Terry Cotton<br><br><strong>Features:</strong> Deep side zipper pockets, Thick drawstrings.</p>
+                <a class="inquiry-btn" onclick="openModal('images/streetwear-shorts.jpg', 'Shorts', '<strong>Fabric:</strong> 100% French Terry Cotton Blend<br><br><strong>Features:</strong> Extra deep pockets, custom metal eyelets, thick cotton drawstrings. Engineered for premium luxury streetwear aesthetic and comfort.')">View Product</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Qaaf Company</h3>
+                <p>A premium clothing manufacturing factory based in the hub of textiles. We specialize in custom sports and casual wear for global brands.</p>
+                <div class="social-icons">
+    <!-- Instagram Link -->
+    <a href="https://www.instagram.com/qaafcompany/" target="_blank" title="Instagram">
+        <i class="fab fa-instagram"></i>
+    </a>
+    <!-- Threads Link -->
+    <a href="https://www.threads.net/@qaafcompany" target="_blank" title="Threads">
+        <i class="fa-brands fa-threads"></i>
+    </a>
+</div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="customization.html">Customization Services</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="footer-col">
+                <h3>Categories</h3>
+                <a href="sports-wear.html">Sports Wear</a>
+                <a href="casual-wear.html">Casual Wear</a>
+                <a href="#">Team Uniforms</a>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Sialkot 51310, Punjab, Pakistan</p>
+                <p><i class="fas fa-envelope"></i> contactqaaf@gmail.com</p>
+                <p><i class="fas fa-phone-alt"></i> +92 324-3502874</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Qaaf Company Manufacturing. All Rights Reserved.
+        </div>
+    </footer>
+
+    <a href="https://wa.me/923243502874?text=Hi%20Qaaf%20Company!%20I%20am%20interested%20in%20your%20Casual%20Wear%20and%20Streetwear%20catalog." target="_blank" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+    <script>
+        const modal = document.getElementById("productModal");
+        const modalImg = document.getElementById("modalImg");
+        const modalTitle = document.getElementById("modalTitle");
+        const modalDesc = document.getElementById("modalDesc");
+        const closeBtn = document.querySelector(".close-btn");
+
+        function openModal(imgSrc, title, desc) {
+            modalImg.src = imgSrc;
+            modalTitle.innerText = title;
+            modalDesc.innerHTML = desc;
+            modal.style.display = "flex";
+        }
+
+        closeBtn.onclick = function() { modal.style.display = "none"; }
+        window.onclick = function(event) { if (event.target == modal) { modal.style.display = "none"; } }
+    </script>
+</body>
+</html>
